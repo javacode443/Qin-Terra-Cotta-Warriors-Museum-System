@@ -1,0 +1,124 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">博物馆名称：</view>
+<view class="detail-item-text">{{detailList.bowuguanmingcheng}}</view>
+</view>
+    <!-- ${column.loginUser}, bowufenlei,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">博物分类：</view>
+<view class="detail-item-text">{{detailList.bowufenlei}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jianzaoshijian,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">建造时间：</view>
+<view class="detail-item-text">{{detailList.jianzaoshijian}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">地理位置：</view>
+<view class="detail-item-text">{{detailList.diliweizhi}}</view>
+</view>
+    <!-- ${column.loginUser}, zhandimianji,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">占地面积：</view>
+<view class="detail-item-text">{{detailList.zhandimianji}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, fajueshijian,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">发掘时间：</view>
+<view class="detail-item-text">{{detailList.fajueshijian}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, zhuyaojiegou,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">主要结构：</view>
+<view class="detail-item-text">{{detailList.zhuyaojiegou}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, wenwushuliang,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">文物数量：</view>
+<view class="detail-item-text">{{detailList.wenwushuliang}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, wenwutedian,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">文物特点：</view>
+<view class="detail-item-text">{{detailList.wenwutedian}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yonghuzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yonghuxingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">预约时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

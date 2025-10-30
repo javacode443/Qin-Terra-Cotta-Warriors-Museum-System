@@ -1,0 +1,171 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#ffffff'   indicator-active-color="#ff746d"   autoplay="{{true}}"  circular="{{true}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"   wx:key="{{index}}">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+
+<view class="detail-box">
+
+<view class="price-box">
+<view  wx:if="{{islike}}" class="iconfont icon-likefill2  storeUp"  bind:tap="cancelLikeTap"></view>
+<view wx:else="" class="iconfont   icon-likeline1 cancel-storeUp"   bind:tap="likeTap"></view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">博物馆名称：</view>
+<view class="detail-item-text">{{detailList.bowuguanmingcheng}}</view>
+</view>
+    <!-- ${column.loginUser}, bowufenlei,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">博物分类：</view>
+<view class="detail-item-text">{{detailList.bowufenlei}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jiage,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">价格：</view>
+<view class="detail-item-text">{{detailList.jiage}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jianzaoshijian,日-->
+<view class="detail-item-box" >
+<view class="detail-item-label">建造时间：</view>
+<view class="detail-item-text">{{detailList.jianzaoshijian}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">地理位置：</view>
+<view class="detail-item-text">{{detailList.diliweizhi}}</view>
+</view>
+    <!-- ${column.loginUser}, zhandimianji,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">占地面积：</view>
+<view class="detail-item-text">{{detailList.zhandimianji}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, fajueshijian,日-->
+<view class="detail-item-box" >
+<view class="detail-item-label">发掘时间：</view>
+<view class="detail-item-text">{{detailList.fajueshijian}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, zhuyaojiegou,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">主要结构：</view>
+<view class="detail-item-text">{{detailList.zhuyaojiegou}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, wenwushuliang,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">文物数量：</view>
+<view class="detail-item-text">{{detailList.wenwushuliang}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, wenwutedian,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">文物特点：</view>
+<view class="detail-item-text">{{detailList.wenwutedian}}</view>
+</view>
+
+
+<view class="detail-detail-img-box">
+<view class="detail-item-label">图片：</view>
+<image class="detail-detail-img-img" wx:if="{{detailList.tupian}}"  src="{{baseURL+picture[0]}}"></image>
+</view>
+    <!-- ${column.loginUser}, storeupnum,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">收藏数量：</view>
+<view class="detail-item-text">{{detailList.storeupnum}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+<view class="commment-box">
+<view class="commment-header">
+<view class="commment-title">评论</view>
+<view class="comment-add-box" bind:tap="addCommentap">
+            <view class="comment-add-icon" class="iconfont icon-xinzeng4"></view>
+    <view class="comment-add-text">添加评论</view>
+</view>
+</view>
+<view class="commment-item" wx:for="{{commmentList}}" wx:key="index">
+<view class="comment-item-user">
+    <image class="item-avatar" src="{{baseURL+item.avatarurl}}" mode="aspectFit" />
+    <view class="item-nickname">{{item.nickname}}</view>
+</view>
+<view :style='{"margin":"8rpx 0 8rpx 0","lineHeight":"48rpx","fontSize":"28rpx","color":"#666666","textIndent":"2em"}' class="text-gray text-content text-df">
+    </view>
+<view class="commment-item-box">
+    <rich-text nodes="{{item.content}}" />
+</view>
+<view class="commment-time">{{item.addtime}}</view>
+</view>
+</view>
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button  class="common-btn"  wx:if="{{bowuguanyuyueShow}}"
+     data-info="bowuguanyuyue,'','',''" bind:tap="onAcrossTap" >
+预约
+</button>
+    <button  class="common-btn"  wx:if="{{!bowuguanyuyueShow}}"
+             data-info="bowuguanyuyue,'','',''" bind:tap="onAcrossTap" >
+        预约
+    </button>
+<button  class="common-btn"  wx:if="{{goupiaoxinxiShow}}"
+     data-info="goupiaoxinxi,'','',''" bind:tap="onAcrossTap" >
+购票
+</button>
+    <button  class="common-btn"  wx:if="{{!goupiaoxinxiShow}}"
+             data-info="goupiaoxinxi,'','',''" bind:tap="onAcrossTap" >
+        购票
+    </button>
+
+
+    
+
+
+</view>
+
+</view>
+</view>

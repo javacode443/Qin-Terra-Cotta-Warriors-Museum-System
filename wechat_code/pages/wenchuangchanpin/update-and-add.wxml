@@ -1,0 +1,90 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">产品名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.chanpinmingcheng==true}}"  placeholder="产品名称" model:value="{{chanpinmingcheng}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >产品类型</view>
+    <picker   class="down-item-picker"     bindchange="chanpinleixingChange" value="{{chanpinleixingIndex}}"  range="{{chanpinleixingList}}">
+                <view class="down-item-picker-text">
+                    {{chanpinleixingIndex||chanpinleixingIndex==0?chanpinleixingList[chanpinleixingIndex]:"请选择产品类型"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <view class="item-label">设计元素</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shejiyuansu==true}}"  placeholder="设计元素" model:value="{{shejiyuansu}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">主题</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhuti==true}}"  placeholder="主题" model:value="{{zhuti}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">材质</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.caizhi==true}}"  placeholder="材质" model:value="{{caizhi}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+    <view class="item-box">
+        <view class="item-label">价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.price==true}}"  placeholder="价格" model:value="{{price}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

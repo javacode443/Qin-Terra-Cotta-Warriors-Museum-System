@@ -1,0 +1,84 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">开放时间：</view>
+<view class="detail-item-text">{{detailList.kaifangshijian}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">门票价格：</view>
+<view class="detail-item-text">{{detailList.menpiaojiage}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">免费政策：</view>
+<view class="detail-item-text">{{detailList.mianfeizhengce}}</view>
+</view>
+    <!-- ${column.loginUser}, xiuxiquyu,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">休息区域：</view>
+<view class="detail-item-text">{{detailList.xiuxiquyu}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, chuwusheshi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">储物设施：</view>
+<view class="detail-item-text">{{detailList.chuwusheshi}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jiaotongzhinan,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">交通指南：</view>
+<view class="detail-item-text">{{detailList.jiaotongzhinan}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, canyinsheshi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">餐饮设施：</view>
+<view class="detail-item-text">{{detailList.canyinsheshi}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

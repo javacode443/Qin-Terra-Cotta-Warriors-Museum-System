@@ -1,0 +1,273 @@
+<view class="index-container">
+    <view class="content">
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#33333330'   indicator-active-color="#ff9933"   autoplay="{{true}}"  circular="{{true}}">
+        <swiper-item class="swiper-item"  wx:for="{{swiperList}}" wx:if="{{index<=2}}" wx:key="{{index}}"       >
+            <image src="{{item.img}}" mode="aspectFill"   class="swiper-img"></image>
+            <view   wx:if="true"  class="swiper-title">{{item.title}}</view>
+        </swiper-item>
+    </swiper>
+
+<!-- 菜单栏menu -->
+
+
+        <view wx:if="{{true}}"   class="grid-box">
+
+            <view wx:for="{{frontMenuList}}" wx:key="index" class="grid-box-item">
+                <view wx:if="{{item.child.length >1}}" data-item="{{item}}" bind:tap="selectTap">
+                    <text class="iconfont {{item.fontClass}} grid-icon" />
+                    <text class="item-munu">{{item.menu}}</text>
+                </view>
+
+                <view wx:else="" data-item="{{item}}" bind:tap="menuTap">
+                    <text class="iconfont {{item.fontClass}} grid-icon" />
+                    <text class="item-munu">{{item.menu}}</text>
+                </view>
+
+            </view>
+
+            <com-popup id="bottomFrame" className="buttom-popup">
+                <view bind:tap="cancelShow" style="display: flex;justify-content: flex-end;margin:20rpx 40rpx 0 0;">取消</view>
+                <view data-myitem="{{myitem}}" bind:tap="tomenuTap" wx:for="{{childItem}}" wx:for-item="myitem" wx:for-index="childindex" style="height: 100%;height: 88rpx;margin:20rpx 0;text-align: center;line-height: 88rpx;border-width: 0 0 2rpx 0;border-style: solid;border-color: #eee;" wx:key="{{childindex}}">
+                    {{myitem.menu}}
+                </view>
+
+
+            </com-popup>
+
+
+
+        </view>
+
+
+<!-- 商品推荐 -->
+    <!-- 商品推荐 -->
+<view class="recommend-max-box">
+    <view class="title">
+        <text class="title-text">展览推荐</text>
+    </view>
+<view class="recommend-list">
+<view  class="recommend-box">
+<view class="recommend-item-top-box">
+<view class="recommend-item-top-left"  catchtap="toDetail"
+      data-tablename="zhanlan"
+      data-item="{{zhanlanList[0]}}"   >
+                        <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-top-left-title">展品名称:{{zhanlanList[0].zhanpinmingcheng}}</view>
+                                            <image  src="{{zhanlanList[0].zhanpintupian}}" mode="aspectFill" class="recommend-item-top-left-img"/>
+                                                            </view>
+<view class="recommend-item-top-right-box">
+    <view   class="recommend-item-top-right-top"  catchtap="toDetail"
+            data-tablename="zhanlan"
+            data-item="{{zhanlanList[1]}}"   >
+                                    <view  wx:if="{{true}}"  class="recommend-item-top-right-top-title">展品名称:{{zhanlanList[1].zhanpinmingcheng}}</view>
+                                                                    <image  src="{{zhanlanList[1].zhanpintupian}}" mode="aspectFill" class="recommend-item-top-right-top-img"/>
+                                                                                                    ``
+    </view>
+    <view   class="recommend-item-top-right-bottom"  catchtap="toDetail"
+            data-tablename="zhanlan"
+            data-item="{{zhanlanList[2]}}"   >
+                                    <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-top-right-bottom-title">展品名称:{{zhanlanList[2].zhanpinmingcheng}}</view>
+                                                                    <image  src="{{zhanlanList[2].zhanpintupian}}" mode="aspectFill" class="recommend-item-top-right-bottom-img"/>
+                                                                                                        </view>
+</view>
+</view>
+<view class="recommend-item-bottom-box">
+<view class="recommend-item-bottom-left-box">
+    <view   class="recommend-item-bottom-left-top"  catchtap="toDetail"
+            data-tablename="zhanlan"
+            data-item="{{zhanlanList[3]}}"   >
+                                    <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-bottom-left-top-title">展品名称:{{zhanlanList[3].zhanpinmingcheng}}</view>
+                                                                    <image  src="{{zhanlanList[3].zhanpintupian}}" mode="aspectFill" class="recommend-item-bottom-left-top-img"/>
+                                                                                                        </view>
+    <view   class="recommend-item-bottom-left-bottom"  catchtap="toDetail"
+            data-tablename="zhanlan"
+            data-item="{{zhanlanList[4]}}"   >
+                                    <view  wx:if="{{$conf.recommend.seven.bottom.title.flag}}" class="recommend-item-bottom-left-bottom-title">展品名称:{{zhanlanList[4].zhanpinmingcheng}}</view>
+                                                                    <image  src="{{zhanlanList[4].zhanpintupian}}" mode="aspectFill" class="recommend-item-bottom-left-bottom-img"/>
+                                                                                                        </view>
+</view>
+<view class="recommend-item-bottom-right"  catchtap="toDetail"
+      data-tablename="zhanlan"
+      data-item="{{zhanlanList[0]}}"   >
+                        <view  wx:if="{{$conf.recommend.seven.bottom.right.bottom.title.flag}}"  class="recommend-item-bottom-right-title">展品名称:{{zhanlanList[0].zhanpinmingcheng}}</view>
+                                            <image  src="{{zhanlanList[0].zhanpintupian}}" mode="aspectFill" class="recommend-item-bottom-right-img"/>
+                                                            </view>
+</view>
+</view>
+
+
+</view>
+
+
+</view>
+
+
+
+
+
+
+    <!-- 商品推荐 -->
+<view class="recommend-max-box">
+    <view class="title">
+        <text class="title-text">臧品推荐</text>
+    </view>
+<view class="recommend-list">
+<view  class="recommend-box">
+<view class="recommend-item-top-box">
+<view class="recommend-item-top-left"  catchtap="toDetail"
+      data-tablename="zangpin"
+      data-item="{{zangpinList[0]}}"   >
+                        <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-top-left-title">臧品名称:{{zangpinList[0].zangpinmingcheng}}</view>
+                                <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-top-left-title">时代:{{zangpinList[0].shidai}}</view>
+                                                        <image  src="{{zangpinList[0].tupian}}" mode="aspectFill" class="recommend-item-top-left-img"/>
+                        </view>
+<view class="recommend-item-top-right-box">
+    <view   class="recommend-item-top-right-top"  catchtap="toDetail"
+            data-tablename="zangpin"
+            data-item="{{zangpinList[1]}}"   >
+                                    <view  wx:if="{{true}}"  class="recommend-item-top-right-top-title">臧品名称:{{zangpinList[1].zangpinmingcheng}}</view>
+                                                <view  wx:if="{{true}}"  class="recommend-item-top-right-top-title">时代:{{zangpinList[1].shidai}}</view>
+                                                                                        <image  src="{{zangpinList[1].tupian}}" mode="aspectFill" class="recommend-item-top-right-top-img"/>
+                                        ``
+    </view>
+    <view   class="recommend-item-top-right-bottom"  catchtap="toDetail"
+            data-tablename="zangpin"
+            data-item="{{zangpinList[2]}}"   >
+                                    <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-top-right-bottom-title">臧品名称:{{zangpinList[2].zangpinmingcheng}}</view>
+                                                <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-top-right-bottom-title">时代:{{zangpinList[2].shidai}}</view>
+                                                                                        <image  src="{{zangpinList[2].tupian}}" mode="aspectFill" class="recommend-item-top-right-bottom-img"/>
+                                            </view>
+</view>
+</view>
+<view class="recommend-item-bottom-box">
+<view class="recommend-item-bottom-left-box">
+    <view   class="recommend-item-bottom-left-top"  catchtap="toDetail"
+            data-tablename="zangpin"
+            data-item="{{zangpinList[3]}}"   >
+                                    <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-bottom-left-top-title">臧品名称:{{zangpinList[3].zangpinmingcheng}}</view>
+                                                <view  wx:if="{{$conf.recommend.seven.top.title.flag}}"  class="recommend-item-bottom-left-top-title">时代:{{zangpinList[3].shidai}}</view>
+                                                                                        <image  src="{{zangpinList[3].tupian}}" mode="aspectFill" class="recommend-item-bottom-left-top-img"/>
+                                            </view>
+    <view   class="recommend-item-bottom-left-bottom"  catchtap="toDetail"
+            data-tablename="zangpin"
+            data-item="{{zangpinList[4]}}"   >
+                                    <view  wx:if="{{$conf.recommend.seven.bottom.title.flag}}" class="recommend-item-bottom-left-bottom-title">臧品名称:{{zangpinList[4].zangpinmingcheng}}</view>
+                                                <view  wx:if="{{$conf.recommend.seven.bottom.title.flag}}" class="recommend-item-bottom-left-bottom-title">时代:{{zangpinList[4].shidai}}</view>
+                                                                                        <image  src="{{zangpinList[4].tupian}}" mode="aspectFill" class="recommend-item-bottom-left-bottom-img"/>
+                                            </view>
+</view>
+<view class="recommend-item-bottom-right"  catchtap="toDetail"
+      data-tablename="zangpin"
+      data-item="{{zangpinList[0]}}"   >
+                        <view  wx:if="{{$conf.recommend.seven.bottom.right.bottom.title.flag}}"  class="recommend-item-bottom-right-title">臧品名称:{{zangpinList[0].zangpinmingcheng}}</view>
+                                <view  wx:if="{{$conf.recommend.seven.bottom.right.bottom.title.flag}}"  class="recommend-item-bottom-right-title">时代:{{zangpinList[0].shidai}}</view>
+                                                        <image  src="{{zangpinList[0].tupian}}" mode="aspectFill" class="recommend-item-bottom-right-img"/>
+                        </view>
+</view>
+</view>
+
+
+</view>
+
+
+</view>
+
+
+
+
+
+
+
+
+
+
+
+<view class="max-list-box">
+
+<view class="goods-list-title-box">
+
+<view class="goods-list-title-text">秦俑坑</view>
+<text bind:tap="checkMoreTap" data-tablename="qinyongkeng"  class="goods-list-title-more" >更多</text>
+</view>
+
+<!--  样式1,2,3oook-->
+
+<!--  样式444oook-->
+
+<!--  样式5-->
+<view class="list-six" >
+<view  class="list-box">
+    <view class="list-item-top"  catchtap="toDetail"
+          data-tablename="qinyongkeng"
+          data-item="{{homeqinyongkengList[0]}}"   >
+<view  wx:if="{{true}}"  class="list-item-top-title">博物馆名称:{{homeqinyongkengList[0].bowuguanmingcheng}}</view>
+<view  wx:if="{{true}}"  class="list-item-top-title">地理位置:{{homeqinyongkengList[0].diliweizhi}}</view>
+<image  src="{{homeqinyongkengList[0].tupian}}" mode="aspectFill" class="list-item-top-img"/>
+    </view>
+    <view class="list-center-box">
+        <view class="list-item-left-box"  catchtap="toDetail"
+              data-tablename="qinyongkeng"
+              data-item="{{homeqinyongkengList[1]}}"   >
+            <view class="list-item-center-left-top">
+<view  wx:if="{{true}}"  class="list-item-center-left-top-title">博物馆名称:{{homeqinyongkengList[1].bowuguanmingcheng}}</view>
+<view  wx:if="{{true}}"  class="list-item-center-left-top-title">地理位置:{{homeqinyongkengList[1].diliweizhi}}</view>
+<image  src="{{homeqinyongkengList[1].tupian}}" mode="aspectFill" class="list-item-center-left-top-img"/>
+            </view>
+            <view class="list-item-center-left-bottom" catchtap="toDetail"
+                  data-tablename="qinyongkeng"
+                  data-item="{{homeqinyongkengList[2]}}" >
+                                                            <view  wx:if="{{true}}"  class="list-item-center-left-bottom-title">博物馆名称:{{homeqinyongkengList[2].bowuguanmingcheng}}</view>
+                                                                                                                                                                                            <view  wx:if="{{true}}"  class="list-item-center-left-bottom-title">地理位置:{{homeqinyongkengList[2].diliweizhi}}</view>
+                                                                                                                                                                                                                                                                    <image  src="{{homeqinyongkengList[2].tupian}}" mode="aspectFill" class="list-item-center-left-bottom-img"/>
+                                                                                    </view>
+
+        </view>
+        <view class="list-item-right-box" >
+            <view  class="list-item-right-top" catchtap="toDetail"
+                   data-tablename="qinyongkeng"
+                   data-item="{{homeqinyongkengList[3]}}"   >
+                                                            <view  wx:if="{{true}}"  class="list-item-right-top-title">博物馆名称:{{homeqinyongkengList[3].bowuguanmingcheng}}</view>
+                                                                                                                                                                                            <view  wx:if="{{true}}"  class="list-item-right-top-title">地理位置:{{homeqinyongkengList[3].diliweizhi}}</view>
+                                                                                                                                                                                                                                                                    <image  src="{{homeqinyongkengList[3].tupian}}" mode="aspectFill" class="list-item-right-top-img"/>
+                                                                        
+            </view>
+            <view  class="list-item-right-bottom" catchtap="toDetail"
+                   data-tablename="qinyongkeng"
+                   data-item="{{homeqinyongkengList[4]}}"   >
+                                                            <view  wx:if="{{true}}"  class="list-item-right-bottom-title">博物馆名称:{{homeqinyongkengList[4].bowuguanmingcheng}}</view>
+                                                                                                                                                                                            <view  wx:if="{{true}}"  class="list-item-right-bottom-title">地理位置:{{homeqinyongkengList[4].diliweizhi}}</view>
+                                                                                                                                                                                                                                                                    <image  src="{{homeqinyongkengList[4].tupian}}" mode="aspectFill" class="list-item-right-bottom-img"/>
+                                                                        
+            </view>
+        </view>
+    </view>
+
+        <view class="list-item-bottom-box"  catchtap="toDetail"
+          data-tablename="qinyongkeng"
+          data-item="{{homeqinyongkengList[5]}}"   >
+<view  wx:if="{{true}}"  class="list-item-bottom-title">秦俑坑：{{homeqinyongkengList[5].bowuguanmingcheng}}</view>
+<view  wx:if="{{true}}"  class="list-item-bottom-title">秦俑坑：{{homeqinyongkengList[5].diliweizhi}}</view>
+<image  src="{{homeqinyongkengList[5].tupian}}" mode="aspectFill" class="list-item-bottom-img"/>
+    </view>
+</view>
+
+</view>
+<!--  样式7ok-->
+<!--  样式8OK-->
+<!--  默认样式9ok-->
+
+</view>
+
+
+
+
+
+
+
+
+    
+
+
+
+    </view>
+</view>

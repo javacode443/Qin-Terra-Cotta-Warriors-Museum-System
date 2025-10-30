@@ -1,0 +1,84 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#ffffff'   indicator-active-color="#ff746d"   autoplay="{{true}}"  circular="{{true}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"   wx:key="{{index}}">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">展品名称：</view>
+<view class="detail-item-text">{{detailList.zhanpinmingcheng}}</view>
+</view>
+<view class="detail-detail-img-box">
+<view class="detail-item-label">展品图片：</view>
+<image class="detail-detail-img-img" wx:if="{{detailList.zhanpintupian}}"  src="{{baseURL+picture[0]}}"></image>
+</view>
+    <!-- ${column.loginUser}, xiangguangushi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">相关故事：</view>
+<view class="detail-item-text">{{detailList.xiangguangushi}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, canguanxianlujianyi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">参观线路建议：</view>
+<view class="detail-item-text">{{detailList.canguanxianlujianyi}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">最近点击时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+
+
+
+
+<view class="detail-item-box">
+<view class="detail-item-label">展品描述</view>
+<view class="detail-item-text">{{detailList.zhanpinmiaoshu}}</view>
+</view>
+<view class="detail-item-box">
+<view class="detail-item-label">注意事项</view>
+<view class="detail-item-text">{{detailList.zhuyishixiang}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

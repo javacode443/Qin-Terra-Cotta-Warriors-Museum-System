@@ -1,0 +1,85 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">位置</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.weizhi==true}}"  placeholder="位置" model:value="{{weizhi}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">面积</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.mianji==true}}"  placeholder="面积" model:value="{{mianji}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">发现时间</view>
+        <picker   class="down-item-picker"    mode="date" value="{{faxianshijian}}"  bindchange="faxianshijianChange" >
+            <view class="down-item-picker-text">  {{faxianshijian}}</view>
+        </picker>
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">类型</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.leixing==true}}"  placeholder="类型" model:value="{{leixing}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">坑内物品</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.kengneiwupin==true}}"  placeholder="坑内物品" model:value="{{kengneiwupin}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">历史价值</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lishijiazhi==true}}"  placeholder="历史价值" model:value="{{lishijiazhi}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

@@ -1,0 +1,46 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">博物馆名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.bowuguanmingcheng==true}}"  placeholder="博物馆名称" model:value="{{bowuguanmingcheng}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">导览地址</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.daolandizhi==true}}"  placeholder="导览地址" model:value="{{daolandizhi}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

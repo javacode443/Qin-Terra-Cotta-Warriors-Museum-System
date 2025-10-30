@@ -1,0 +1,70 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">展品名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanpinmingcheng==true}}"  placeholder="展品名称" model:value="{{zhanpinmingcheng}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadzhanpintupian">
+    <view   class="item-label">展品图片</view>
+    <image  src="{{zhanpintupianPath?zhanpintupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+    <view class="item-box">
+        <view class="item-label">相关故事</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xiangguangushi==true}}"  placeholder="相关故事" model:value="{{xiangguangushi}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">参观线路建议</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.canguanxianlujianyi==true}}"  placeholder="参观线路建议" model:value="{{canguanxianlujianyi}}" />
+    </view>
+
+<view class="item-box"  >
+    <view class="item-label">展品描述</view>
+
+    <textarea model:value="{{zhanpinmiaoshu}}" placeholder="展品描述"     data-info="{{zhanpinmiaoshu}}" maxlength="300" id="zhanpinmiaoshu"></textarea>
+</view>
+
+<view class="item-box"  >
+    <view class="item-label">注意事项</view>
+
+    <textarea model:value="{{zhuyishixiang}}" placeholder="注意事项"     data-info="{{zhuyishixiang}}" maxlength="300" id="zhuyishixiang"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

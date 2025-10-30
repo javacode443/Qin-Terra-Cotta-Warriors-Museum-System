@@ -1,0 +1,10 @@
+
+{
+  "usingComponents": {
+    "com-date": "/component/com-date/com-date",
+    "com-edit": "/component/com-editor/com-editor"
+  },
+  "navigationBarTitleText": "最新通知",
+  "navigationBarBackgroundColor":"#FFFFFF",
+  "navigationBarTextStyle": "black"
+}

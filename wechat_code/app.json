@@ -1,0 +1,152 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/forget/forget",
+  "pages/yonghu/register",
+
+  "pages/shop-orders/orders-confirm",
+  "pages/shop-orders/orders-list",
+  "pages/shop-recharge/recharge",
+  "pages/shop-cart/shop-cart",
+  "pages/shop-recharge/pay-confirm",
+    "pages/pay-confirm/pay-confirm",
+    "pages/user-info/user-info",
+
+
+
+    "pages/reply/reply",
+
+
+    "component/dateTimePicker/dateTime",
+    "component/com-date/com-date",
+    "component/com-editor/com-editor",
+    "component/edit-and-add/edit-and-add",
+    "component/comment-item/comment-item",
+    "component/com-popup/com-popup",
+    "component/com-video/com-video",
+    "component/com-manySel/com-manySel",
+    "component/tree-menu/tree-menu",
+   "pages/yonghu/detail",
+    "pages/yonghu/update-and-add",
+    "pages/yonghu/list",
+   "pages/chanpinleixing/detail",
+    "pages/chanpinleixing/update-and-add",
+    "pages/chanpinleixing/list",
+   "pages/wenchuangchanpin/detail",
+    "pages/wenchuangchanpin/update-and-add",
+    "pages/wenchuangchanpin/list",
+  "pages/address/list",
+  "pages/address/detail",
+   "pages/qinyongkeng/detail",
+    "pages/qinyongkeng/update-and-add",
+    "pages/qinyongkeng/list",
+   "pages/bowuguanyuyue/detail",
+    "pages/bowuguanyuyue/update-and-add",
+    "pages/bowuguanyuyue/list",
+   "pages/goupiaoxinxi/detail",
+    "pages/goupiaoxinxi/update-and-add",
+    "pages/goupiaoxinxi/list",
+  "pages/chat/list",
+  "pages/storeup/list",
+   "pages/zhanlan/detail",
+    "pages/zhanlan/update-and-add",
+    "pages/zhanlan/list",
+   "pages/bowufenlei/detail",
+    "pages/bowufenlei/update-and-add",
+    "pages/bowufenlei/list",
+   "pages/yizhi/detail",
+    "pages/yizhi/update-and-add",
+    "pages/yizhi/list",
+   "pages/zangpin/detail",
+    "pages/zangpin/update-and-add",
+    "pages/zangpin/list",
+   "pages/zixunfuwu/detail",
+    "pages/zixunfuwu/update-and-add",
+    "pages/zixunfuwu/list",
+   "pages/bianminfuwu/detail",
+    "pages/bianminfuwu/update-and-add",
+    "pages/bianminfuwu/list",
+   "pages/zuixintongzhi/detail",
+    "pages/zuixintongzhi/update-and-add",
+    "pages/zuixintongzhi/list",
+   "pages/daolan/detail",
+    "pages/daolan/update-and-add",
+    "pages/daolan/list",
+   "pages/discusswenchuangchanpin/detail",
+    "pages/discusswenchuangchanpin/update-and-add",
+    "pages/discusswenchuangchanpin/list",
+   "pages/discussqinyongkeng/detail",
+    "pages/discussqinyongkeng/update-and-add",
+    "pages/discussqinyongkeng/list",
+    "pages/addcomment/addcomment",
+    "pages/center/center"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    }
+  },
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarTextStyle": "black"
+  },
+
+  "tabBar": {
+    "selectedColor": "#33a3dc",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "/static/index.png",
+        "selectedIconPath": "/static/index1.png",
+        "text": "首页"
+      },
+
+
+
+
+  {
+  "pagePath": "pages/wenchuangchanpin/list",
+    "iconPath": "/static/tabs/1/icon1.png",
+    "selectedIconPath": "/static/tabs/1/icon1_act.png",
+      "text": "文创产品"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+  "pagePath": "pages/daolan/list",
+    "iconPath": "/static/tabs/1/icon2.png",
+    "selectedIconPath": "/static/tabs/1/icon2_act.png",
+      "text": "导览"
+  },
+
+
+
+
+      {
+        "pagePath": "pages/center/center",
+        "iconPath": "static/tabs/1/mine.png",
+        "selectedIconPath": "static/tabs/1/mine1.png",
+        "text": "我的"
+      }
+
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

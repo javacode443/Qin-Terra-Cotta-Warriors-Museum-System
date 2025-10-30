@@ -1,0 +1,140 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">博物馆名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.bowuguanmingcheng==true}}"  placeholder="博物馆名称" model:value="{{bowuguanmingcheng}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >博物分类</view>
+    <picker   class="down-item-picker"     bindchange="bowufenleiChange" value="{{bowufenleiIndex}}"  range="{{bowufenleiList}}">
+                <view class="down-item-picker-text">
+                    {{bowufenleiIndex||bowufenleiIndex==0?bowufenleiList[bowufenleiIndex]:"请选择博物分类"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <view class="item-label">价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiage==true}}"  placeholder="价格" model:value="{{jiage}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">建造时间</view>
+        <picker   class="down-item-picker"    mode="date" value="{{jianzaoshijian}}"  bindchange="jianzaoshijianChange" >
+            <view class="down-item-picker-text">  {{jianzaoshijian}}</view>
+        </picker>
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">地理位置</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.diliweizhi==true}}"  placeholder="地理位置" model:value="{{diliweizhi}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">占地面积</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhandimianji==true}}"  placeholder="占地面积" model:value="{{zhandimianji}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">发掘时间</view>
+        <picker   class="down-item-picker"    mode="date" value="{{fajueshijian}}"  bindchange="fajueshijianChange" >
+            <view class="down-item-picker-text">  {{fajueshijian}}</view>
+        </picker>
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">主要结构</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhuyaojiegou==true}}"  placeholder="主要结构" model:value="{{zhuyaojiegou}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">文物数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.wenwushuliang==true}}"  placeholder="文物数量" model:value="{{wenwushuliang}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">文物特点</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.wenwutedian==true}}"  placeholder="文物特点" model:value="{{wenwutedian}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

@@ -1,0 +1,169 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">票编号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.piaobianhao==true}}"  placeholder="票编号" model:value="{{piaobianhao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">博物馆名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.bowuguanmingcheng==true}}"  placeholder="博物馆名称" model:value="{{bowuguanmingcheng}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiage==true}}"  placeholder="价格" model:value="{{jiage}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">建造时间</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jianzaoshijian==true}}"  placeholder="建造时间" model:value="{{jianzaoshijian}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">地理位置</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.diliweizhi==true}}"  placeholder="地理位置" model:value="{{diliweizhi}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">占地面积</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhandimianji==true}}"  placeholder="占地面积" model:value="{{zhandimianji}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">发掘时间</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fajueshijian==true}}"  placeholder="发掘时间" model:value="{{fajueshijian}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">主要结构</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhuyaojiegou==true}}"  placeholder="主要结构" model:value="{{zhuyaojiegou}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">文物数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.wenwushuliang==true}}"  placeholder="文物数量" model:value="{{wenwushuliang}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">文物特点</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.wenwutedian==true}}"  placeholder="文物特点" model:value="{{wenwutedian}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">购票时间</view>
+        <view class="down-item-picker"  bindtap="ongoupiaoshijianTap">
+            <view class="down-item-picker-text">         {{goupiaoshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showgoupiaoshijian}}" bind:dateHandler="goupiaoshijianTap"></com-date>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

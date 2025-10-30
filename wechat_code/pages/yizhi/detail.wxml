@@ -1,0 +1,76 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">位置：</view>
+<view class="detail-item-text">{{detailList.weizhi}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">面积：</view>
+<view class="detail-item-text">{{detailList.mianji}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">发现时间：</view>
+<view class="detail-item-text">{{detailList.faxianshijian}}</view>
+</view>
+    <!-- ${column.loginUser}, leixing,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">类型：</view>
+<view class="detail-item-text">{{detailList.leixing}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, kengneiwupin,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">坑内物品：</view>
+<view class="detail-item-text">{{detailList.kengneiwupin}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, lishijiazhi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">历史价值：</view>
+<view class="detail-item-text">{{detailList.lishijiazhi}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

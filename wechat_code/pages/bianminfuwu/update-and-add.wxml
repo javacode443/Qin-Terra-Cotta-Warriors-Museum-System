@@ -1,0 +1,102 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">开放时间</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.kaifangshijian==true}}"  placeholder="开放时间" model:value="{{kaifangshijian}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">门票价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.menpiaojiage==true}}"  placeholder="门票价格" model:value="{{menpiaojiage}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">免费政策</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.mianfeizhengce==true}}"  placeholder="免费政策" model:value="{{mianfeizhengce}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">休息区域</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xiuxiquyu==true}}"  placeholder="休息区域" model:value="{{xiuxiquyu}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">储物设施</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.chuwusheshi==true}}"  placeholder="储物设施" model:value="{{chuwusheshi}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">交通指南</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiaotongzhinan==true}}"  placeholder="交通指南" model:value="{{jiaotongzhinan}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">餐饮设施</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.canyinsheshi==true}}"  placeholder="餐饮设施" model:value="{{canyinsheshi}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
